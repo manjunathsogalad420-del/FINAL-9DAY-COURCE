@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KLE Travels</title>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+body{background:#fff8e1}
+header{
+  background:#ad7550;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+nav{
+  background:#333;
+  text-align:center;
+  padding:12px;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 12px;
+  font-weight:bold;
+}
+nav a:hover{color:yellow}
+.banner{
+  width:100%;
+  height:400px;
+  object-fit:cover;
+  object-position:center center;
+  display:block;
+}
+.box{
+  background:white;
+  margin:20px;
+  padding:20px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  text-align:center;
+}
+h2{color:#ff6600;margin-bottom:10px}
+.container{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  padding:20px;
+}
+.card{
+  width:300px;
+  background:white;
+  border:2px solid #ccc;
+  border-radius:10px;
+  padding:10px;
+  text-align:center;
+}
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:8px;
+  display:block;
+}
+.card h3{margin:10px 0 5px}
+.card p{color:green;font-weight:bold}
+.btn{
+  background:#ff6600;
+  color:white;
+  padding:10px 20px;
+  border-radius:10px;
+  display:inline-block;
+  text-decoration:none;
+  font-weight:bold;
+  cursor:pointer;
+  margin-top:10px;
+  list-style:none;
+}
+label{font-weight:bold;margin:0 10px;cursor:pointer}
+.hide{display:none}
+.show{
+  display:none;
+  background:#fff8e1;
+  padding:15px;
+  margin-top:15px;
+  border-radius:8px;
+  line-height:30px;
+  text-align:left;
+}
+#district:checked ~ #districtList{display:inline-block}
+#state:checked ~ #stateList{display:inline-block}
+#call:checked ~ #callBox{display:block}
+#whatsapp:checked ~ #whatsappBox{display:block}
+#email:checked ~ #emailBox{display:block}
+#address:checked ~ #addressBox{display:block}
+.form{
+  max-width:500px;
+  margin:auto;
+  text-align:left;
+}
+.form label{display:block;margin:10px 0 0}
+input, select{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+details .show{display:block;text-align:center}
+details img{width:200px;height:200px;margin-top:10px}
+footer{
+  background:#2b1111;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>KLE Travels </h1>
+<p>All India Permited </p>
+</header>
+
+ <div class="bc">
+ <nav>
+<a href="#home">Home</a>
+<a href="#places">Places</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+</nav> 
+</div>
+ <nav>
+      <img class="banner" src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1200">
+
+<div class="box" id="home">
+<h2>Welcome to KLE Travels 🤞</h2>
+<p>We provide safe and cheap travel service for College tours and Holidays.</p>
+<a href="#booking" class="btn">Book Now</a>
+</div>
+
+<div class="box" id="places">
+<h2>Select Places</h2>
+<input class="hide" type="radio" name="place" id="district">
+<label for="district">Out of District</label>
+<input class="hide" type="radio" name="place" id="state">
+<label for="state">Out of State</label>
+
+<ul class="show" id="districtList">
+<li>• Gokak Falls - ₹4999/-</li>
+<li>• Hampi - ₹2999/-</li>
+<li>• Coorg - ₹3999/-</li>
+<li>• Sakleshpur - ₹3999/-</li>
+<li>• Mysore - ₹3499/-</li>
+</ul>
+
+<ul class="show" id="stateList">
+<li>• Goa - ₹5999/-</li>
+<li>• Kerala - ₹7999/-</li>
+<li>• Maharashtra - ₹6999/-</li>
+<li>• Tamil Nadu - ₹6499/-</li>
+<li>• Andhra Pradesh - ₹7499/-</li>
+</ul>
+</div>
+
+<div class="container">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?w=600">
+<h3>Winter Season</h3>
+<p>₹4999/-</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600">
+<h3>Summer Season</h3>
+<p>₹1999/-</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1428592953211-077101b2021b?w=600">
+<h3>Rainy Season</h3>
+<p>₹3999/-</p>
+</div>
+</div>
+
+<div class="box" id="booking">
+<h2>Booking</h2>
+<div class="form">
+<label>Your Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Arrival Place</label>
+<select>
+<option>-- Select Place --</option>
+<option>Gokak Falls - ₹4999/-</option>
+<option>Hampi - ₹2999/-</option>
+<option>Coorg - ₹3999/-</option>
+<option>Goa - ₹5999/-</option>
+<option>Kerala - ₹7999/-</option>
+</select>
+
+<label>Date</label>
+<input type="date">
+
+<label>Amount</label>
+<input type="text" placeholder="Enter amount ₹">
+
+<details>
+<summary class="btn">Book Now - Scan and Pay</summary>
+<div class="show">
+<p><b>Scan and Pay</b></p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=9380574120@upi%26pn=KLETravels">
+<p>UPI: 9380574120@upi</p>
+</div>
+</details>
+</div>
+</div>
+
+<div class="box" id="contact">
+<h2>Select Contact</h2>
+<input class="hide" type="radio" name="contact" id="call">
+<label for="call">Call</label>
+<input class="hide" type="radio" name="contact" id="whatsapp">
+<label for="whatsapp">WhatsApp</label>
+<input class="hide" type="radio" name="contact" id="email">
+<label for="email">Email</label>
+<input class="hide" type="radio" name="contact" id="address">
+<label for="address">Address</label>
+
+<div class="show" id="callBox">📞 Call: 9380574120</div>
+<div class="show" id="whatsappBox">💬 WhatsApp: 9380574120</div>
+<div class="show" id="emailBox">📧 manjunathSogalad@gmail.com</div>
+<div class="show" id="addressBox">📍 KLE Travels, Belagavi, Karnataka</div>
+</div>
+
+<footer>manjunathSogalad@gmail.com | Call: 9380574120</footer>
+
+</body>
+</html>
